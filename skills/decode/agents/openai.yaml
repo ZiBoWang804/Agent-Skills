@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decode"
+  short_description: "Fix garbled text and encoding issues."
+  default_prompt: "Use $decode to inspect garbled text, detect encoding mismatches, and recover readable output."

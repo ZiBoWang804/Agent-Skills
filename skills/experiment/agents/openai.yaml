@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment"
+  short_description: "Run coursework experiments from task to report."
+  default_prompt: "Use $experiment to turn this coursework task into code, experiment artifacts, visualizations, and a final report."
